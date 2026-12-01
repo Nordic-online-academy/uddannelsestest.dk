@@ -696,20 +696,15 @@ input[aria-invalid="true"] { border-color: #B3321F; }
 /* ══════════════════════════════
    TRUST BAR
 ══════════════════════════════ */
-.trust-bar {
-  background: var(--cream-2);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 1.5rem clamp(1rem, 4vw, 3rem);
+.hero-trust {
+  display: grid; grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 14px clamp(1.25rem, 3vw, 2.25rem);
+  margin-top: 1.75rem;
 }
-.trust-inner {
-  max-width: 1100px; margin: 0 auto;
-  display: flex; align-items: center; justify-content: center;
-  gap: clamp(1.5rem, 4vw, 4rem); flex-wrap: wrap;
-}
+@media (max-width: 380px) { .hero-trust { grid-template-columns: minmax(0, 1fr); } }
 .trust-item {
   display: flex; align-items: center; gap: 8px;
-  font-size: 13px; color: var(--ink-2); font-weight: 300; white-space: nowrap;
+  font-size: 13px; color: var(--ink-2); font-weight: 300;
 }
 .trust-item-icon {
   width: 28px; height: 28px; border-radius: 50%;
@@ -798,6 +793,13 @@ input[aria-invalid="true"] { border-color: #B3321F; }
         </a>
       </div>
 
+      <div class="hero-trust">
+        <div class="trust-item"><span class="trust-item-icon">⚡</span>Klar på 2 minutter</div>
+        <div class="trust-item"><span class="trust-item-icon">🆓</span>Helt gratis</div>
+        <div class="trust-item"><span class="trust-item-icon">🎯</span>Personlig anbefaling</div>
+        <div class="trust-item"><span class="trust-item-icon">💬</span>Gratis studievejledning</div>
+      </div>
+
     </div>
 
     <div class="hero-visual">
@@ -828,17 +830,6 @@ input[aria-invalid="true"] { border-color: #B3321F; }
     </div>
   </div>
 </section>
-
-<!-- ══ TRUST BAR ══ -->
-<div class="trust-bar">
-  <div class="trust-inner">
-    <div class="trust-item"><span class="trust-item-icon">⚡</span>Klar på 2 minutter</div>
-    <div class="trust-item"><span class="trust-item-icon">🎯</span>Personlig anbefaling</div>
-    <div class="trust-item"><span class="trust-item-icon">🆓</span>Helt gratis</div>
-    <div class="trust-item"><span class="trust-item-icon">💬</span>Gratis studievejledning</div>
-
-  </div>
-</div>
 
 <!-- ══ HOW IT WORKS ══ -->
 <section class="how" id="hvordan">
